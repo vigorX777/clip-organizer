@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clip Organizer"
+  short_description: "整理按日期落盘的剪藏文件并生成分类日报"
+  default_prompt: "Use $clip-organizer to organize dated clip folders, generate a local digest, and archive clips into category folders."
