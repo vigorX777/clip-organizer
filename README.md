@@ -1,5 +1,7 @@
 # clip-organizer
 
+[English](./README.md) | [简体中文](./README.zh-CN.md)
+
 `clip-organizer` is a local skill for turning date-based clip inbox folders into a maintained content archive.
 
 It is designed for a workflow where Web Collector saves Markdown clips into `剪藏文件/YYYY-MM-DD/`, and you want a tool that can:
@@ -29,6 +31,7 @@ The digest is built for a content creation workflow rather than generic bookmark
 ```text
 clip-organizer/
 ├── README.md
+├── README.zh-CN.md
 ├── SKILL.md
 ├── agents/
 │   └── openai.yaml
